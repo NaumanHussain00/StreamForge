@@ -2,6 +2,9 @@
 
 Production-grade microservices platform for uploading, transcoding, and securely streaming video with adaptive quality (HLS).
 
+## High Level Diagram
+![image alt](https://raw.githubusercontent.com/NaumanHussain00/StreamForge/refs/heads/main/Stream%20Forge%20HLD.png)
+
 ## What this project does
 
 When an admin uploads a video, the platform automatically:
